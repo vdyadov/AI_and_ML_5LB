@@ -1,0 +1,5 @@
+itemset_length,itemset,transaction_count,critical_support_threshold
+1,mineral water,1788,0.23836821757099053
+2,"mineral water, spaghetti",448,0.05972536995067324
+3,"ground beef, mineral water, spaghetti",128,0.017064391414478068
+4,"chocolate, milk, mineral water, spaghetti",37,0.004932675643247567

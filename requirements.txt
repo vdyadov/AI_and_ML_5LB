@@ -1,0 +1,5 @@
+matplotlib
+mlxtend
+numpy
+pandas
+seaborn
